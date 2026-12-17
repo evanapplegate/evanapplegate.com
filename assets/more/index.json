@@ -72,7 +72,7 @@
  {
   "slug": "disc2",
   "full": "/assets/more/full/disc2.mp4",
-  "source": "file:///Users/evanapplegate/Dropbox/freelance/replace_dorik/evanapplegate/disc2.mp4",
+  "source": "file:///Users/evanapplegate/Dropbox/freelance/replace_dorik/thumbs_sources/disc2.mp4",
   "alt": "Durin website: automated drilling to accelerate mineral discovery",
   "kind": "vid",
   "clothing": false,
@@ -128,5 +128,15 @@
   "clothing": true,
   "w": 200,
   "h": 200
+ },
+ {
+  "slug": "back1",
+  "full": "/assets/more/full/back1.jpg",
+  "source": "file:///Users/evanapplegate/Dropbox/freelance/replace_dorik/thumbs_sources/back1.jpg",
+  "alt": "Black T-shirt, back, printed with a white relief map of the western United States",
+  "kind": "pic",
+  "clothing": false,
+  "w": 200,
+  "h": 175
  }
 ]
